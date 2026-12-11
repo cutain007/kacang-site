@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>咔藏 KaCang — 小工具，大顺手</title>
+  <meta name="description" content="咔藏 KaCang 是你的日常工具箱：截图标注、屏幕贴图、剪贴板历史、识别取色。本地优先，按需启用，让每一步更顺手。">
+  <meta name="theme-color" content="#7c5cff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="咔藏 KaCang 首页">
+        <span class="brand-logo">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 9V7a6 6 0 0 1 12 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <rect x="4" y="9" width="16" height="11" rx="3" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="14.5" r="1.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>咔藏</strong>
+          <small>KaCang</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#showcase">展示</a>
+        <a href="#why">为什么选择咔藏</a>
+        <a href="#download">下载</a>
+      </nav>
+
+      <a href="#download" class="btn btn-primary nav-cta">获取咔藏 <span aria-hidden="true">→</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-glow"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR EVERYDAY TOOLBOX</div>
+          <h1>小工具，<br><span class="gradient-text">大顺手。</span></h1>
+          <p class="hero-lead">灵感和信息，随手咔藏。<br>截下眼前的画面，留下需要的信息。<br>一个安静常驻的小工具箱，让每一步更顺手。</p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary btn-lg">在微软商店获取 <span aria-hidden="true">↗</span></a>
+            <a href="#features" class="btn btn-ghost btn-lg">看看它能做什么</a>
+          </div>
+          <div class="hero-shortcut">
+            <span class="kbd-group"><kbd>Ctrl</kbd><span>+</span><kbd>A</kbd></span>
+            <span>唤起截图，快到不可思议</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            </div>
+            <img src="assets/app-main.png" alt="咔藏 KaCang 工具箱主界面截图" class="app-screenshot">
+          </div>
+          <div class="float-badge badge-one">
+            <span class="badge-icon">✂</span>
+            <span><strong>截图与标注</strong><small>框选 · 标注 · 复制</small></span>
+          </div>
+          <div class="float-badge badge-two">
+            <span class="badge-icon badge-icon-green">▣</span>
+            <span><strong>屏幕贴图</strong><small>固定 · 拖动 · 对照</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 功能网格 -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow center"><span class="eyebrow-dot"></span> FEATURES</div>
+          <h2>常用工具，<span class="gradient-text">一应俱全</span></h2>
+          <p>本地优先，按需启用。只留下你真正需要的那一个。</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon icon-purple">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6 8V6a2 2 0 0 1 2-2h2M14 4h2a2 2 0 0 1 2 2v2M18 16v2a2 2 0 0 1-2 2h-2M10 20H8a2 2 0 0 1-2-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="8" y="8" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>截图与标注</h3>
+            <p>框选屏幕，随手添加标注，一步复制或保存。看到的信息，即刻成为你的素材。</p>
+            <span class="feature-tag">快捷键 Ctrl + A</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon icon-green">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 5v14" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>屏幕贴图</h3>
+            <p>多张图片随手固定，自由拖动、缩放与对照。让参考资料始终停在你眼前。</p>
+            <span class="feature-tag">固定剪贴板图片</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon icon-orange">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>剪贴板历史</h3>
+            <p>找回复制过的文本和图片，搜索后再次使用。再也不怕「刚刚那段话」找不回来。</p>
+            <span class="feature-tag">搜索即用</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon icon-blue">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h10M4 18h13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>识别与取色</h3>
+            <p>图片文字一键识别，屏幕颜色随手汲取。灵感与数据，都能准确捕获。</p>
+            <span class="feature-tag">OCR · 取色</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon icon-pink">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="4" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>工具管理</h3>
+            <p>每个工具都能按需启用或收起，界面永远干净。你的工具箱，由你说了算。</p>
+            <span class="feature-tag">按需启用</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon icon-teal">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>本地优先</h3>
+            <p>数据优先留在本地，不打断、不上传、不打扰。安静常驻，只在你需要时出现。</p>
+            <span class="feature-tag">隐私安心</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 展示区 -->
+    <section class="section section-alt" id="showcase">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow center"><span class="eyebrow-dot"></span> IN ACTION</div>
+          <h2>一个界面，<span class="gradient-text">所有工具</span></h2>
+          <p>清晰的侧边导航，卡片式的工具布局，上手零门槛。</p>
+        </div>
+
+        <div class="showcase-wrap reveal">
+          <div class="mockup-frame large">
+            <div class="mockup-bar">
+              <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+              <span class="mockup-title">咔藏 · 工具箱</span>
+            </div>
+            <img src="assets/app-main.png" alt="咔藏 KaCang 完整工具箱界面" class="app-screenshot">
+          </div>
+        </div>
+
+        <div class="showcase-points">
+          <div class="point reveal"><span class="point-num">01</span><h4>侧边直达</h4><p>工具箱、剪贴板历史、识别取色，一点即达。</p></div>
+          <div class="point reveal"><span class="point-num">02</span><h4>状态可见</h4><p>每个工具是否启用，一眼看清，随心切换。</p></div>
+          <div class="point reveal"><span class="point-num">03</span><h4>一键操作</h4><p>常用动作放在卡片上，点一下就完成。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 为什么选择 -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-copy reveal">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> WHY KACANG</div>
+            <h2>把复杂留给我们，<br><span class="gradient-text">把顺手留给你。</span></h2>
+            <p>咔藏不是又一个臃肿的软件合集。它更像一把趁手的小折刀——平时安静地待在角落，需要时总能第一时间帮上忙。</p>
+            <ul class="why-list">
+              <li><span class="check">✓</span><div><strong>轻量安静</strong><small>常驻后台，几乎不占用你的注意力。</small></div></li>
+              <li><span class="check">✓</span><div><strong>本地优先</strong><small>内容优先保存在本地，隐私更安心。</small></div></li>
+              <li><span class="check">✓</span><div><strong>按需启用</strong><small>只开启你用得到的工具，界面始终清爽。</small></div></li>
+              <li><span class="check">✓</span><div><strong>快捷键唤醒</strong><small>一次按键，立刻开始截图与记录。</small></div></li>
+            </ul>
+          </div>
+          <div class="why-visual reveal">
+            <div class="quote-card">
+              <div class="quote-mark">“</div>
+              <p>截下眼前的画面，留下需要的信息。<br>一个安静常驻的小工具箱，<br>让每一步更顺手。</p>
+              <div class="quote-by">— 咔藏 KaCang</div>
+            </div>
+            <div class="stat-row">
+              <div class="stat"><strong>6+</strong><small>实用工具</small></div>
+              <div class="stat"><strong>1</strong><small>统一入口</small></div>
+              <div class="stat"><strong>0</strong><small>多余打扰</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 下载 CTA -->
+    <section class="section cta-section" id="download">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-glow"></div>
+          <div class="eyebrow center"><span class="eyebrow-dot"></span> GET STARTED</div>
+          <h2>现在，让每一步<br><span class="gradient-text">更顺手。</span></h2>
+          <p>免费下载咔藏，把常用工具装进一个小巧的工具箱。</p>
+          <div class="cta-actions">
+            <a href="#" class="btn btn-store btn-lg" id="storeLink">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 3l8 5-8 5V3z" fill="currentColor" opacity=".9"/><path d="M12 9l9-6-9 5-9-5 9 6z" fill="currentColor"/><path d="M12 11v10l9-5V5l-9 6z" fill="currentColor" opacity=".85"/><path d="M12 11L3 5v11l9 5V11z" fill="currentColor" opacity=".7"/></svg>
+              从微软商店获取
+            </a>
+          </div>
+          <p class="cta-note">支持 Windows · 免费下载 · 本地优先</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo small">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 9V7a6 6 0 0 1 12 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4" y="9" width="16" height="11" rx="3" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="14.5" r="1.5" fill="currentColor"/></svg>
+        </span>
+        <div><strong>咔藏 KaCang</strong><small>小工具，大顺手。</small></div>
+      </div>
+      <nav class="footer-links" aria-label="页脚导航">
+        <a href="#features">功能</a>
+        <a href="#showcase">展示</a>
+        <a href="#why">关于</a>
+        <a href="#download">下载</a>
+      </nav>
+      <p class="copyright">© 2026 KaCang. 保留所有权利。</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
